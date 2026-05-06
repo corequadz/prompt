@@ -1,2 +1,4 @@
-# promthub
-My prompts for AI
+В этом репозитории можно найти мои промпты для нейросетей.
+
+Навигация:
+1. [Промпт для проверки сочинений ЕГЭ](https://github.com/corequadz/prompt/blob/main/soch_ege)
